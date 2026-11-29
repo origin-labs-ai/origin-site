@@ -2,7 +2,10 @@
 .next
 node_modules
 out
-public/sites
+public/sites/anthropic/pages-assets
+public/sites/anthropic/webflow
+public/sites/anthropic/sanity
+public/sites/anthropic/css
 docs
 temp
 sites.tar

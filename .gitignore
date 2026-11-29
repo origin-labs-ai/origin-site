@@ -51,7 +51,12 @@ temp/
 .vercel
 .env*
 
-# Heavy captured assets are downloaded from the GitHub release at build time
-public/sites/
+# Heavy captured assets (pages-assets, webflow, sanity, css) stay out of git;
+# fonts and images used by the site are tracked.
+public/sites/*
+!public/sites/anthropic/
+public/sites/anthropic/*
+!public/sites/anthropic/fonts/
+!public/sites/anthropic/images/
 _next/
 out/
