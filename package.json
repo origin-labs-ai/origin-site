@@ -1,27 +1,40 @@
+
 {
-  "name": "ai-website-clone-template",
-  "version": "0.6.1",
+  "name": "origin-site",
+  "version": "0.1.0",
   "private": true,
-  "description": "Clone any website into a clean, modern Next.js codebase using AI coding agents",
-  "author": "JCodesMore",
-  "license": "MIT",
+  "description": "Official website of Origin, an independent AI research and product studio building useful, understandable, and safe systems.",
+  "author": "Origin Labs",
   "repository": {
     "type": "git",
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template.git"
+    "url": "https://github.com/origin-labs-ai/origin-site.git"
   },
-  "homepage": "https://github.com/JCodesMore/ai-website-cloner-template",
+  "homepage": "https://origin-labs-ai.vercel.app",
   "bugs": {
-    "url": "https://github.com/JCodesMore/ai-website-cloner-template/issues"
+    "url": "https://github.com/origin-labs-ai/origin-site/issues"
   },
   "keywords": [
-    "claude-code",
-    "website-clone",
-    "reverse-engineering",
-    "nextjs",
+    "origin",
+    "origin-corporation",
+    "origin-labs",
+    "origin-labs-ai",
+    "origin-corp",
     "ai",
-    "template",
+    "artificial-intelligence",
+    "ai-research",
+    "ai-safety",
+    "responsible-ai",
+    "ai-alignment",
+    "ai-governance",
+    "ai-policy",
+    "ai-models",
+    "research-lab",
+    "nextjs",
+    "react",
+    "typescript",
     "tailwindcss",
-    "shadcn-ui"
+    "github-pages",
+    "static-site"
   ],
   "engines": {
     "node": ">=24"
@@ -58,3 +71,4 @@
     "typescript": "^5"
   }
 }
+
