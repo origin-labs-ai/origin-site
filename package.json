@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Official website of Origin, an independent AI research and product studio building useful, understandable, and safe systems.",
-  "author": "Origin Labs",
+  "author": "Satyam Thakur",
   "repository": {
     "type": "git",
     "url": "https://github.com/origin-labs-ai/origin-site.git"
@@ -18,7 +18,7 @@
     "origin-corporation",
     "origin-labs",
     "origin-labs-ai",
-    "origin-corp",
+    "origin-corps",
     "ai",
     "artificial-intelligence",
     "ai-research",
